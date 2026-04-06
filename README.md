@@ -23,4 +23,4 @@ Currently deepening my React and Next.js skills and actively looking for my next
 
 ---
 
-Seattle, WA | [linkedin.com/in/pt-corrigan](https://www.linkedin.com/in/pt-corrigan/) | ✅ Open to work
+Seattle, WA | [linkedin.com/in/ptc-codes](https://www.linkedin.com/in/ptc-codes/) | ✅ Open to work
