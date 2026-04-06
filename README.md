@@ -1,5 +1,3 @@
-# ptc-codes
-
 ## Hi, I'm Patrick 👋
 
 Frontend developer based in Seattle, WA focused on accessible and responsive web applications.
